@@ -13,8 +13,11 @@ Since it's a wiki, fill free to improve it, both SeAT and Slackbot are open sour
 
 # Where can I start
 If you want to learn a little bit about this package and how it is working : [Introduction](https://github.com/warlof/slackbot/wiki/Introduction)
+
 If you want to learn more about how database is structured, you will find few more information : [Package tablespace](https://github.com/warlof/slackbot/wiki/Package-tablespace)
+
 For a setup guideline, please refer to [Setup](https://github.com/warlof/slackbot/wiki/Setup)
+
 Finally, you will find common question/problem into [Knowledge base](https://github.com/warlof/slackbot/wiki/Knowledge-Base)
 
 #Contact
