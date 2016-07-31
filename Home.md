@@ -10,3 +10,9 @@ On all page of this Wiki, there will always have a badge sticky on top of them i
 ---
 
 Since it's a wiki, fill free to improve it, both SeAT and Slackbot are open source. The largest the community is, the most helpfull it will be.
+
+#Contact
+
+You can find me on official SeAT slack reachable here https://eve-seat.slack.com. Fill free to create an account and discuss with other people. It's a place where you will be able to find quick information aswell, but never forget to look here before asking something on Slack ;)
+
+If you find an issue or want to improve Slackbot, fill free to fork the project or open an issue. I will work on it as fast as I can.
