@@ -31,7 +31,7 @@ It will ensure that your [SeAT](https://github.com/eveseat/seat) always know wha
 - keeping channels name and id up to date
 - keeping users list up to date
 
-(the relation between [SeAT](https://github.com/eveseat/seat) and Slack is only based on a simple table which is storing both Slack member ID and [SeAT](https://github.com/eveseat/seat) user id, you will find more information about this in package tablespace)
+(the relation between [SeAT](https://github.com/eveseat/seat) and Slack is only based on a simple table which is storing both Slack member ID and [SeAT](https://github.com/eveseat/seat) user id, you will find more information about this in [package tablespace](https://github.com/warlof/slackbot/wiki/Package-tablespace))
 
 You can start the daemon using `slack:daemon:run` but supervisor is doing it for you and will keep an eye on him if process will die. You will find more information on the Setup page.
 
