@@ -1,3 +1,5 @@
+![Documentation Version](https://img.shields.io/badge/version-0.5.x-blue.svg)
+
 # Slack side
 > Since the bot is using a non public endpoint, we're not able to use the application process which is using OAuth.
 > That why we need to use test-token which is giving few more power than OAuth
