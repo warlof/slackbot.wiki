@@ -1,4 +1,4 @@
-![Documentation version](https://img.shields.io/badge/version-0.7.x-blue.svg)
+![Documentation version](https://img.shields.io/badge/version-0.5.x-blue.svg)
 
 Currently, package is composed from following table :
 - `slack_users` which is storing relation between Slack member and SeAT user
