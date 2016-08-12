@@ -1,7 +1,10 @@
+![Documentation version](https://img.shields.io/badge/version-0.7.x-blue.svg)
+
 In order to help me to debug, fill free to open an issue with following queries result. All of those queries provide non sensitive information only (no api keys will be revealed, no password, no username and no mail address)
 
 For all queries, you need to replace variables value according to this :
-`SEAT_USERNAME` : The SeAT user ID you want to test (you can find it in your SeAT user list into COnfiguration > Users.
+- `SEAT_USERNAME` : The SeAT user ID you want to test (you can find it in your SeAT user list into Configuration > Users.
+- `SLACK_PRIVATE` : Either `TRUE` or `FALSE` according to which channel list you want (respectively private or public)
 
 Provide information about Slack channels
 ```
