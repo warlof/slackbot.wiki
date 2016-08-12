@@ -1,4 +1,4 @@
-![Documentation Version](https://img.shields.io/badge/version-0.5.x-blue.svg)
+![Documentation Version](https://img.shields.io/badge/version-0.7.x-blue.svg)
 
 # Slack side
 > Since the bot is using a non public endpoint, we're not able to use the application process which is using OAuth.
