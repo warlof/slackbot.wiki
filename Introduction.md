@@ -1,4 +1,4 @@
-![Documentation Version](https://img.shields.io/badge/version-0.5.x-blue.svg)
+![Documentation version](https://img.shields.io/badge/version-0.7.x-blue.svg)
 
 > When something is new, the first of all thing is to hunderstand how it is working. Indeed, since source are open, you can try to hunderstand this by yourself, but it's always easier if the original minder explain it to you.
 
@@ -55,7 +55,7 @@ Following rules are followed by both [Slack Ass Kicker](https://github.com/warlo
  - [Slack Ass Kicker](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackAssKicker.php) will kick the boy
 
 ## Helpers Job
-Since some guy would be able to use this package with an existing `Slack Team`, I'm providing the package with two usefull commands which are `slack:update:channels` and `slack:update:users`.
+Since some guy would be able to use this package with an existing `Slack Team`, I'm providing the package with two usefull commands which are `slack:channels:update` and `slack:users:update`.
 
 ### Slack Update Users
 This command provide you a way to updating manually [SeAT](https://github.com/eveseat/seat) relation between Slack Member and [SeAT](https://github.com/eveseat/seat) User. It will use mail address as an aggregate point and stalking all your Slack Team member in order to established a connection with your [SeAT](https://github.com/eveseat/seat) user.
