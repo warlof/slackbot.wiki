@@ -1,16 +1,16 @@
 ![Documentation version](https://img.shields.io/badge/version-0.7.x-blue.svg)
 
-> When something is new, the first of all thing is to hunderstand how it is working. Indeed, since source are open, you can try to hunderstand this by yourself, but it's always easier if the original minder explain it to you.
+> When something is new, the first of all thing is to understand how it is working. Indeed, since source are open, you can try to understand this by yourself, but it's always easier if the original minder explain it to you.
 
 > But this way is hard for none initiated guy and I will try to explain important thing as simple as I'm able.
 
-> In addition, when you hunderstand thing, it's easier to explain it to other and/or to find why something is broken.
+> In addition, when you understand thing, it's easier to explain it to other and/or to find why something is broken.
 
 ---
 
 # Basics
 
-If you want to "manage" your Slack team with [SeAT](https://github.com/eveseat/seat), so you need to hunderstand there is two place basically not connected together. By this thing, I mean what you're doing on [SeAT](https://github.com/eveseat/seat) is not known by Slack and reverse.
+If you want to "manage" your Slack team with [SeAT](https://github.com/eveseat/seat), so you need to understand there is two place basically not connected together. By this thing, I mean what you're doing on [SeAT](https://github.com/eveseat/seat) is not known by Slack and reverse.
 
 This package only provide you a way to keep thing as mush up to date as possible by using the technical thing
 - Slack API
