@@ -1,5 +1,8 @@
 ![Documentation Version](https://img.shields.io/badge/version-2.x.y-blue.svg)
 
+# Requirements
+In order to be used, Slack is requiring https url on its new Event API. It doesn't allow unstrusted SSL certificate (auto generated one). You can claim free certificates from Let's Encrypt or Start SSL.
+
 # Slack side
 
 1. go on [Slack Application](https://api.slack.com/apps)
