@@ -1,4 +1,4 @@
-![Documentation version](https://img.shields.io/badge/version-0.7.x-blue.svg)
+![Documentation version](https://img.shields.io/badge/version-2.x.y-blue.svg)
 
 > When something is new, the first of all thing is to understand how it is working. Indeed, since source are open, you can try to understand this by yourself, but it's always easier if the original minder explain it to you.
 
@@ -14,35 +14,32 @@ If you want to "manage" your Slack team with [SeAT](https://github.com/eveseat/s
 
 This package only provide you a way to keep thing as mush up to date as possible by using the technical thing
 - Slack API
-- Slack RTM (Real Time Message)
+- Slack Events (kind of outgoing webhook)
 
-Slack is providing a way to do what you're browser or other Slack Application are doing using `Slack RTM`
-- sending message
-- receiving message
-- know when a new user is joining Slack
-- renaming public channel or private channel (as know as group in Slack API)
-- creating public channel or private channel (as know as group in Slack API)
+Slack is providing a way to be informed about what you're browser or other Slack Application are doing using `Slack Event`
+- message has been sent
+- an user join the team/channel/group
+- a channel has been created/renamed/archived
 
 Does thing are doable using event which can be found on [official Slack documentation](https://api.slack.com/events)
 
-## Slack Daemon
-Handling RTM events is the job of [Slack Daemon](https://github.com/warlof/slackbot/blob/master/src/Commands/SlackDaemon.php)
+## Slack Events
+Listening for events is the job of SeAT, but Slack is in charge of them. So Slack will inform SeAT every time an event to which you've subscibed is appening.
+
 It will ensure that your [SeAT](https://github.com/eveseat/seat) always know what's happening on your Slack without you need to do anything yourself.
 - keeping channels name and id up to date
 - keeping users list up to date
 
 (the relation between [SeAT](https://github.com/eveseat/seat) and Slack is only based on a simple table which is storing both Slack member ID and [SeAT](https://github.com/eveseat/seat) user id, you will find more information about this in [package tablespace](https://github.com/warlof/slackbot/wiki/Package-tablespace))
 
-You can start the daemon using `slack:daemon:run` but supervisor is doing it for you and will keep an eye on him if process will die. You will find more information on the [Setup](https://github.com/warlof/slackbot/wiki/Setup#supervisor) page.
-
 ## Slack Updater
 The main command of this package is `slack:update`
 
 Behind this command, there are two distinct job called [Slack Receptionist](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackReceptionist.php) and [Slack Ass Kicker](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackAssKicker.php)
 
-The receptionist is checking guy in order to invite people into either the team if they are not already in it or into channels whereas the ass kicker is checking guy in order to kick people from existing channels.
+The receptionist is checking guy in order to invite people into channels whereas the ass kicker is checking guy in order to kick people from existing channels.
 
-This command is runned by a schedule which can be manage in SeAT. Recommanded frequency is every 5 minutes, it's not often in order to avoid to spam too much Slack API and it's enough to keep your Slack safe.
+This command is runned by a schedule which can be manage in SeAT. Recommanded frequency is every 5 minutes, it's not often in order to avoid to spam too much Slack API and it's enough to keep your Slack safe. In addition, 2.x release reduce the Slack API call amount by using redis. Everytime Slack is informing SeAT that something change in a channel, we push data in cache and the job is always checking cache first.
 
 ### Rules
 Following rules are followed by both [Slack Ass Kicker](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackAssKicker.php) and [Slack Receptionist](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackReceptionist.php) :
