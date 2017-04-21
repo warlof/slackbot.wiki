@@ -1,4 +1,4 @@
-![Documentation version](https://img.shields.io/badge/version-0.7.x-blue.svg)
+![Documentation version](https://img.shields.io/badge/version-2.1.x-blue.svg)
 
 In order to help me to debug, fill free to open an issue with following queries result. All of those queries provide non sensitive information only (no api keys will be revealed, no password, no username and no mail address)
 
@@ -80,6 +80,16 @@ from eve_api_keys eak
 join account_api_key_info_characters aakic on aakic.keyID = eak.key_id
 join slack_channel_corporations scc on aakic.corporationID = scc.corporation_id
 join slack_channels sc on scc.channel_id = sc.id
+join users u on eak.user_id = u.id
+where u.`name` = @SEAT_USERNAME
+and sc.is_group = @SLACK_PRIVATE)
+UNION
+(select channel_id, sc.`name`
+from eve_api_keys eak
+join account_api_key_info_characters aakic on aakic.keyID = eak.key_id
+join character_character_sheet_corporation_titles ccsct on aakic.characterID = ccsct.characterID
+join slack_channel_titles sct on aakic.corporationID = sct.corporation_id
+join slack_channels sc on sct.channel_id = sc.id
 join users u on eak.user_id = u.id
 where u.`name` = @SEAT_USERNAME
 and sc.is_group = @SLACK_PRIVATE)
