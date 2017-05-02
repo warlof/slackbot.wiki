@@ -44,8 +44,7 @@ This command is runned by a schedule which can be manage in SeAT. Recommanded fr
 ### Rules
 Following rules are followed by both [Slack Ass Kicker](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackAssKicker.php) and [Slack Receptionist](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackReceptionist.php) :
 - The user is handling keys which are all up to date and at least one account is pledged
- - If [SeAT](https://github.com/eveseat/seat) is not already knowing the `Slack member ID`, [Slack Receptionist](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackReceptionist.php) will send an invite using the associated user mail address
- - If the user match to a channel permission and [SeAT](https://github.com/eveseat/seat) is already knowing the user `Slack member ID`, [Slack Receptionist](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackReceptionist.php) will invite on them
+- If the user match to a channel permission and [SeAT](https://github.com/eveseat/seat) is already knowing the user `Slack member ID`, [Slack Receptionist](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackReceptionist.php) will invite on them
 - The user is handling at least one key which is no longer up to date or no longer have pledged account
  - [Slack Ass Kicker](https://github.com/warlof/slackbot/blob/master/src/Jobs/SlackAssKicker.php) will kick the user from all channel on which he is.
 - User which are on channel which not match to established permission
