@@ -70,3 +70,6 @@ The table available on the right allow you to see the detail of applied permissi
 - corporation : all user which have at least one character in a specific corporation
 - title : all user which own a specific title in a corporation
 - alliance : all user which have at least one character in a specific alliance (this require `eve:eve-update` command to be run at least once)
+
+# Quick howto
+![Setup howto](http://imgur.com/a/VlAds)
