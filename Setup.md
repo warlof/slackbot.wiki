@@ -72,4 +72,4 @@ The table available on the right allow you to see the detail of applied permissi
 - alliance : all user which have at least one character in a specific alliance (this require `eve:eve-update` command to be run at least once)
 
 # Quick howto
-![Setup howto](http://imgur.com/a/VlAds)
+![Setup howto](http://i.imgur.com/MTbOE0q.png)
