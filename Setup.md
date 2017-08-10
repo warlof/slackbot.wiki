@@ -18,7 +18,12 @@ In order to be used, Slack is requiring https url on its new Event API. It doesn
 
 1. put your SeAT instance offline by running `php artisan down`
 2. including slackbot into SeAT with `composer require warlof/slackbot`
-3. add the plugin to your SeAT instance by editing the file in `config/app.php` and append this line `Warlof\Seat\Slackbot\SlackbotServiceProvider::class` after `// Example\Package\ServiceProvider::class`
+3. add the plugin to your SeAT instance by editing the file in `config/app.php` and append this line `Warlof\Seat\Slackbot\SlackbotServiceProvider::class` after https://github.com/eveseat/seat/blob/2.0.0/config/app.php#L185-L187
+```
+/*
+ * Package Service Providers...
+ */
+```
 4. publish the newly installed package with `php artisan vendor:publish --force`
 5. update your database with `php artisan migrate`
 6. restart supervisor using `sudo service supervisor restart` in order to load new codes
